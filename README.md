@@ -7,7 +7,9 @@ Detects snakes in images, videos and webcam streams, and classifies each detecte
 feature extractor → a hybrid stacking ensemble (LightGBM + XGBoost + ExtraTrees, hyper-parameters tuned
 with IGWO, logistic-regression meta-learner, isotonic calibration) gives the venom probability.
 
-![System flow](docs/system_flow.png)
+<p align="center">
+  <img src="docs/inference_workflow.png" alt="Inference workflow" width="650">
+</p>
 
 | Resource | Link |
 |---|---|
@@ -24,7 +26,7 @@ with IGWO, logistic-regression meta-learner, isotonic calibration) gives the ven
 ## Folder structure
 
 ```
-snake_ml_project/
+snake-detection-venom-classification/
 ├── src/                      All runnable code (run from the project root)
 │   ├── config.py             Every path in the project, in one place
 │   ├── 00_prepare_dataset.py Merge the Kaggle folders into data/Images/
