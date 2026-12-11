@@ -1,0 +1,19 @@
+# Environment
+snake_env/
+__pycache__/
+*.pyc
+
+# Large data / generated files (too big for git)
+data/Images/
+features/
+models/**/*.pkl
+models/**/*.pth
+models/**/*.joblib
+models/**/*.model
+outputs/
+experiments/old_results/
+_to_delete/
+catboost_info/
+
+# local scratch
+release_assets/

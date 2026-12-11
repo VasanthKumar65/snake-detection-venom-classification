@@ -1,0 +1,17 @@
+{
+  "scaler": "scaler_cnn_hybrid_mix3_et.joblib",
+  "pca": null,
+  "igwo_best_params": "igwo_best_params_mix3_et.json",
+  "oof_meta": "meta_logistic_oof_mix3_et.joblib",
+  "fold_oof_models": "fold_base_models_oof_mix3_et.joblib",
+  "final_base_models": [
+    "lgb_final_mix3_et_seed_42.pkl",
+    "xgb_final_mix3_et_seed_7.model",
+    "et_final_mix3_et_seed_2025.pkl"
+  ],
+  "final_meta": "final_meta_logistic_mix3_et.joblib",
+  "calibrator": "isotonic_calibrator_hybrid_mix3_et.joblib",
+  "threshold_info": "threshold_info_hybrid_mix3_et.json",
+  "metrics": "test_metrics_hybrid_mix3_et.json",
+  "classification_report": "classification_report_hybrid_mix3_et.txt"
+}

@@ -1,0 +1,13 @@
+{
+  "ensemble_train_acc_final": 0.9998525436225116,
+  "ensemble_val_acc_final": 0.9818975270728948,
+  "ensemble_test_acc_final": 0.8131868131868132,
+  "ensemble_train_loss_final": 0.016490942549372327,
+  "ensemble_val_loss_final": 0.05653427322837704,
+  "ensemble_test_loss_final": 0.40103727294006075,
+  "best_iterations": {
+    "lgb_best_iter": 270,
+    "xgb_best_iter": 202,
+    "et_best_iter": 856
+  }
+}

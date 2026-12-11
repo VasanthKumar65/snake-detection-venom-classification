@@ -1,0 +1,24 @@
+# Versions taken from the project's working environment (snake_env).
+# For GPU: install the CUDA build of torch/torchvision from pytorch.org first.
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+joblib==1.5.2
+tqdm==4.67.1
+pillow==11.3.0
+opencv-python==4.12.0.88
+matplotlib==3.10.6
+
+# Deep learning
+torch==2.9.1
+torchvision==0.24.1
+efficientnet_pytorch==0.7.1
+tensorflow==2.20.0        # only for src/03_extract_cnn_features.py
+albumentations==2.0.8     # only for src/03_extract_cnn_features.py
+
+# Gradient boosting
+lightgbm==4.6.0
+xgboost==2.0.3
+
+# Web UI
+gradio==6.0.0
